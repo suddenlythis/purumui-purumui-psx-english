@@ -4,7 +4,7 @@ An unofficial fan translation patch for **Purumui Purumui** (プルムイ プル
 It contains only the changes to the game's disc image, not the game: you need your own
 disc image of **Purumui Purumui (Japan)**.
 
-Purumui Purumui is a "morphing RPG". A girl who fell from the sky cooks for Mui, a little
+Purumui Purumui is a cute "morphing RPG". A girl who fell from the sky cooks for Mui, a little
 orange creature, and every dish she makes turns him into something new: a ladder, a bridge, a
 balloon, whatever it takes to keep the two of them fighting through perilous temples and caves.
 
@@ -41,7 +41,7 @@ Version 1.0: the script, the menus, the cooking screens and the pictures with te
 | Title and logos | Done | A new English logo on the boot screen and the title screen. In all three intro clips the logo was replaced and animated to match the Japanese animation |
 | Movies | Done | The opening logos and the "Bonus" card are in English. No movie has dialogue to subtitle. The ending's staff roll is left in Japanese |
 | Memory card | Done | Save titles show in English in the console's memory card screen |
-| Tested on | DuckStation and PCSX-Redux | Not tested on real hardware |
+| Tested on | DuckStation | Not tested on real hardware |
 
 Details are in [What is in English](#what-is-in-english),
 [What was changed in the game](#what-was-changed-in-the-game),
