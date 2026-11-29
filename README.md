@@ -12,8 +12,8 @@ balloon, whatever it takes to keep the two of them fighting through perilous tem
  · [How to install](INSTALL.md) · [Checksums](SHA1SUMS.txt)
 
 <p align="center">
-  <img src="screenshots/cover.png" height="360" alt="The front cover with the new English logo: Madoka with Mui and the cast behind her, 'Purumui Purumui' and 'A morphing RPG'.">
-  <img src="screenshots/01-title.png" height="360" alt="The title screen with the new English logo, 'Press the START button' and the copyright line.">
+  <img src="screenshots/cover.png" height="300" alt="The front cover with the new English logo: Madoka with Mui and the cast behind her, 'Purumui Purumui' and 'A morphing RPG'.">
+  <img src="screenshots/01-title.png" height="300" alt="The title screen with the new English logo, 'Press the START button' and the copyright line.">
 </p>
 
 An English logo was created for this translation, and animation effects were applied to it to
