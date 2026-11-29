@@ -126,9 +126,8 @@ Japanese game keeps the old program and text in memory, so boot the game fresh i
 
 ## About this translation
 
-**Faithful.** The translation follows the Japanese closely: nothing added, dropped, softened
-or strengthened. The story, the jokes and the characters' ways of speaking are kept as they
-are.
+**Faithful.** The translation follows the Japanese closely. The story, the jokes and
+the characters' ways of speaking are kept as they are.
 
 **Voices.** Each character keeps the voice the Japanese gives them. Mui ends his sentences
 with "mui", as he does in Japanese, and the other verbal tics are kept the same way: Chu Chu's
