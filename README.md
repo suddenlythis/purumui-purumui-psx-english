@@ -1,4 +1,4 @@
-# Purumui Purumui (PlayStation) English translation v1.0
+# Purumui Purumui (PlayStation) English translation v1.0.1
 
 An unofficial fan translation patch for **Purumui Purumui** (プルムイ プルムイ).
 It contains only the changes to the game's disc image, not the game: you need your own
@@ -8,7 +8,7 @@ Purumui Purumui is a cute "morphing RPG". A girl who fell from the sky cooks for
 orange creature, and every dish she makes turns him into something new: a ladder, a bridge, a
 balloon, whatever it takes to keep the two of them fighting through perilous temples and caves.
 
-**[Download the patch (v1.0)](https://github.com/suddenlythis/purumui-purumui-psx-english/releases/tag/v1.0)**
+**[Download the patch (v1.0.1)](https://github.com/suddenlythis/purumui-purumui-psx-english/releases/tag/v1.0.1)**
  · [How to install](INSTALL.md) · [Checksums](SHA1SUMS.txt)
 
 <p align="center">
@@ -28,7 +28,7 @@ demo movies that play when the title screen is left idle):
 
 ## Progress
 
-Version 1.0: the script, the menus, the cooking screens and the pictures with text are translated.
+Version 1.0.1: the script, the menus, the cooking screens and the pictures with text are translated.
 
 | Area | Status | Details |
 |---|---|---|
@@ -217,7 +217,7 @@ Movies
 
 ## Known issues
 
-- None known in v1.0. If you find a problem, please open an issue and say where in the game
+- None known in v1.0.1. If you find a problem, please open an issue and say where in the game
   it happened.
 
 ## Technical
@@ -233,6 +233,7 @@ Movies
 
 | Version | Date | Notes |
 |---|---|---|
+| v1.0.1 | 2026-11-30 | Updated the language used in some item descriptions |
 | v1.0 | 2026-11-29 | First release. Full script, menus, cooking screens, dish and ingredient names, the recipe book, pictures with text, a new English logo and the logo animation in the opening movies |
 
 ---

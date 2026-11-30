@@ -1,12 +1,12 @@
-Purumui Purumui (PlayStation) - English translation v1.0 - SHA-1 checksums
+Purumui Purumui (PlayStation) - English translation v1.0.1 - SHA-1 checksums
 
 The release download
-8636029839b45a8058e3f81261fee9359acf4213  PurumuiPurumui-EN-v1.0.zip
+c8b4ca8ed3e0785bd1b552ad9119899524e92f86  PurumuiPurumui-EN-v1.0.1.zip
 
 Files inside the zip
-db1872904825d71b4c9515f909e56efdef7c8978  PurumuiPurumui-EN-v1.0.xdelta
+eb474ec504a8d45c089061a2f9bdee3db495173c  PurumuiPurumui-EN-v1.0.1.xdelta
 8760d622665c521ad7950128f4f2cc6da53b50ca  Purumui Purumui (English).cue
 
 Your disc image, 602,888,160 bytes
 83aded18f88fe743b20dc58ce6f7cdb99d53c3f0  before patching: Purumui Purumui (Japan).bin
-993ffb3f4a6abaf1d8c5a237494569dacc947fa7  after patching with PurumuiPurumui-EN-v1.0.xdelta
+289f6e21a26068a8efa973425912e79efc0dadfb  after patching with PurumuiPurumui-EN-v1.0.1.xdelta

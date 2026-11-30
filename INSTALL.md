@@ -1,4 +1,4 @@
-# Installing the Purumui Purumui English translation (v1.0)
+# Installing the Purumui Purumui English translation (v1.0.1)
 
 The download contains only the changes to the game's disc image, not the game. You need your
 own disc image of Purumui Purumui (Japan), the Redump version.
@@ -22,7 +22,7 @@ own disc image of Purumui Purumui (Japan), the Redump version.
 
 | File | What it is |
 |---|---|
-| `PurumuiPurumui-EN-v1.0.xdelta` | The patch |
+| `PurumuiPurumui-EN-v1.0.1.xdelta` | The patch |
 | `Purumui Purumui (English).cue` | Optional cue sheet, only for the side-by-side alternative below. Most people do not need it |
 | `README.txt` | The release notes |
 
@@ -33,7 +33,7 @@ Patch the `.bin` with the `.xdelta`. Keep the file name, and open your usual `.c
 ### With Delta Patcher
 
 1. Original file = your `Purumui Purumui (Japan).bin`
-2. XDelta patch = `PurumuiPurumui-EN-v1.0.xdelta`
+2. XDelta patch = `PurumuiPurumui-EN-v1.0.1.xdelta`
 3. Tick Backup original file in the settings, then Apply patch.
 
 ### With the command line
@@ -42,7 +42,7 @@ xdelta3 writes a new file, so rename the original first:
 
 ```
 ren "Purumui Purumui (Japan).bin" "original.bin"
-xdelta3 -d -s "original.bin" PurumuiPurumui-EN-v1.0.xdelta "Purumui Purumui (Japan).bin"
+xdelta3 -d -s "original.bin" PurumuiPurumui-EN-v1.0.1.xdelta "Purumui Purumui (Japan).bin"
 ```
 
 ### Check the result
@@ -51,7 +51,7 @@ The patched file is 602,888,160 bytes with this SHA-1 checksum:
 
 | File | SHA-1 after patching |
 |---|---|
-| Patched `.bin` | `993ffb3f4a6abaf1d8c5a237494569dacc947fa7` |
+| Patched `.bin` | `289f6e21a26068a8efa973425912e79efc0dadfb` |
 
 ## Alternative: keep the Japanese and English discs side by side
 
