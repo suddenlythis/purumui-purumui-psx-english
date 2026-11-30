@@ -103,7 +103,7 @@ PocketStation's own screen).
 |---|---|
 | ![The title menu with the cursor on New Game: New Game, Continue and Pocket Kitchen.](screenshots/02-title-menu.png) | ![The boot screen: the Culture Publishers and F2 Company logos, Madoka and Mui, and the English logo.](screenshots/03-boot-screen.png) |
 | ![Mui at the fountain: 'This is Fountain Square, mui! It's the symbol of our village, mui.'](screenshots/04-fountain-square.png) | ![Madoka swings her sword at a monster in the temple.](screenshots/05-sword.png) |
-| ![The Kitchen Menu: Tidy Up, Recipe Cooking, Inspiration Cooking.](screenshots/06-kitchen-menu.png) | ![The Bread recipe card: 'Knead Wheat ground to flour and make the Bread nicely!', with Method below.](screenshots/07-recipe-card.png) |
+| ![The Kitchen Menu: Tidy Up, Recipe Cooking, Inspiration Cooking.](screenshots/06-kitchen-menu.png) |
 | ![Mama Goddess: '...Madoka... You have safely obtained the Knight Medal...'](screenshots/08-goddess-temple.png) | ![Mui: 'This is the house of Chu Chu, the smallest resident of Puru Village, mui.'](screenshots/09-chu-chu.png) |
 | ![A puzzle room in the Mirror Lake Temple: stone blocks to push on the ice.](screenshots/10-ice-puzzle.png) | ![The status screen: HP, SP, Key Items, Medals, Money and Time.](screenshots/11-status.png) |
 | ![The haunted mansion, with a STAFF ONLY notice on the door. Mui: 'So this is where Boin was, mui.'](screenshots/12-haunted-mansion.png) | ![Shaina: 'Ugh, you're such a worrywart, Shadopuri.'](screenshots/13-shaina.png) |
